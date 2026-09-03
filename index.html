@@ -1,10 +1,200 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Base de Datos: Crepes & Waffles</title><link rel="stylesheet" href="styles.css"></head><body>
-<nav><b>BD · C&amp;W</b><span><a href="#proyecto">Proyecto</a><a href="#modelo">MER</a><a href="#sql">SQL</a><a href="#analisis">Análisis</a></span></nav>
-<header><small>UNIVERSIDAD CATÓLICA DE COLOMBIA</small><h1>Base de datos para <em>Crepes &amp; Waffles</em></h1><p>Diseño e implementación de un modelo relacional básico para organizar clientes, productos y pedidos.</p><div class="cover"><div><small>Estudiante</small><b>Robinson Carrascal Ballesteros</b></div><div><small>Asignatura</small><b>Base de Datos</b></div><div><small>Docente</small><b>Ingeniero Jaime Fernando Pérez González</b></div><div><small>Fecha</small><b>Agosto de 2026</b></div></div></header>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Diseño y análisis de una base de datos relacional para el caso académico Crepes & Waffles.">
+  <title>Base de Datos · Crepes & Waffles</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+  <b>BD · C&amp;W</b>
+  <span><a href="#empresa">Empresa</a><a href="#modelo">Modelo</a><a href="#implementacion">SQL</a><a href="#normalizacion">3FN</a><a href="#resultados">Resultados</a></span>
+</nav>
+<header>
+  <small>UNIVERSIDAD CATÓLICA DE COLOMBIA</small>
+  <h1>Base de datos para <em>Crepes &amp; Waffles</em></h1>
+  <p>Creación, carga y análisis de un modelo relacional en MySQL Workbench.</p>
+  <div class="cover">
+    <div><small>Estudiante</small><b>Robinson Carrascal Ballesteros</b></div>
+    <div><small>Asignatura</small><b>Base de Datos</b></div>
+    <div><small>Docente</small><b>Ing. Jaime Fernando Pérez González</b></div>
+    <div><small>Actividad</small><b>Unidad 4</b></div>
+  </div>
+</header>
 <main>
-<section id="proyecto"><div class="title"><i>01</i><h2>Proyecto y empresa</h2></div><div class="cards"><article><h3>Introducción</h3><p>Esta actividad aplica conceptos de bases de datos relacionales mediante un caso académico inspirado en Crepes &amp; Waffles. La solución se desarrolló en MySQL Workbench.</p></article><article><h3>Objetivo</h3><p>Diseñar una base de datos sencilla para almacenar pedidos y consultar productos vendidos, ventas por canal y compras por cliente.</p></article><article><h3>Contexto</h3><p>Crepes &amp; Waffles es una empresa colombiana del sector gastronómico que ofrece alimentos y bebidas mediante restaurantes, domicilios y pedidos para llevar.</p></article></div><p class="note">Los nombres, precios y transacciones son datos simulados con fines exclusivamente académicos.</p></section>
-<section id="modelo" class="cream"><div class="title"><i>02</i><h2>Modelo entidad-relación</h2></div><img class="large" src="assets/modelo-er.png" alt="Modelo entidad-relación"><p>Un cliente puede realizar varios pedidos; cada pedido puede contener varios detalles; y cada producto puede aparecer en distintos detalles de pedido. Las llaves foráneas mantienen estas relaciones.</p></section>
-<section id="sql" class="dark"><div class="title"><i>03</i><h2>Implementación en MySQL Workbench</h2></div><p>Las tablas se crearon en el orden: <b>clientes → productos → pedidos → detalle_pedido</b>.</p><div class="stats"><b>4<small>tablas</small></b><b>5<small>clientes</small></b><b>6<small>productos</small></b><b>6<small>pedidos</small></b><b>12<small>detalles</small></b></div><div class="gallery"><figure><img src="assets/tablas-creadas.jpg"><figcaption>Tablas creadas.</figcaption></figure><figure><img src="assets/codigo-creacion.jpg"><figcaption>Código de creación.</figcaption></figure><figure><img src="assets/insercion-1.jpg"><figcaption>Inserción de clientes, productos y pedidos.</figcaption></figure><figure><img src="assets/insercion-2.jpg"><figcaption>Inserción del detalle.</figcaption></figure></div></section>
-<section id="analisis"><div class="title"><i>04</i><h2>Análisis de productividad</h2></div><div class="results"><article><h3>Productos más vendidos</h3><img src="assets/resultado-productos.jpg"><p>La limonada natural ocupa el primer lugar con 6 unidades.</p></article><article><h3>Ventas por canal</h3><img src="assets/resultado-canales.jpg"><p>Restaurante lidera con $152.000, seguido de domicilio con $84.000 y para llevar con $33.000.</p></article><article><h3>Clientes con mayores compras</h3><img src="assets/resultado-clientes.jpg"><p>Laura Gómez presenta el mayor valor de compras: $112.000.</p></article></div><details><summary>Ver código de las consultas</summary><div class="queryimgs"><img src="assets/consultas-1.jpg"><img src="assets/consultas-2.jpg"></div></details><aside><h3>Aplicación</h3><p>Los resultados permiten priorizar inventario para productos de mayor salida, fortalecer el canal restaurante y plantear acciones de fidelización. Un análisis empresarial real requeriría más registros y periodos.</p></aside></section>
-<section class="cream"><div class="title"><i>05</i><h2>Conclusiones y bibliografía</h2></div><ol><li>El modelo organiza la información sin repetir innecesariamente datos.</li><li>Las llaves primarias y foráneas conservan las relaciones entre tablas.</li><li>Las consultas convierten los registros en información útil para decisiones operativas.</li></ol><h3>Bibliografía en español</h3><p>Crepes &amp; Waffles. (s. f.). <i>Sitio web oficial</i>. <a href="https://crepesywaffles.com/">https://crepesywaffles.com/</a></p><p>Oracle. (s. f.). <i>Manual de referencia de MySQL 8.0</i>. <a href="https://dev.mysql.com/doc/refman/8.0/es/">https://dev.mysql.com/doc/refman/8.0/es/</a></p></section>
-</main><footer>Robinson Carrascal Ballesteros · Universidad Católica de Colombia</footer></body></html>
+<section id="empresa">
+  <div class="title"><i>01</i><h2>Empresa y propósito</h2></div>
+  <div class="intro-grid">
+    <article><h3>Crepes &amp; Waffles</h3><p>Es una empresa colombiana del sector gastronómico. Para este ejercicio se simularon sus clientes, productos, sucursales, pedidos y pagos.</p></article>
+    <article><h3>Propósito</h3><p>Construir una base organizada que permita guardar las ventas y analizarlas por producto, categoría, canal, cliente, sucursal y mes.</p></article>
+  </div>
+  <p class="note">Toda la información utilizada es ficticia y tiene fines exclusivamente académicos.</p>
+</section>
+
+<section id="modelo" class="cream">
+  <div class="title"><i>02</i><h2>Modelo relacional</h2></div>
+  <img class="large screenshot" src="assets/u4-diagrama.jpg" alt="Diagrama relacional generado en MySQL Workbench">
+  <p class="caption">Diagrama generado mediante ingeniería inversa en MySQL Workbench.</p>
+  <p>El modelo tiene siete tablas. <code>pedidos</code> conecta clientes y sucursales; <code>detalle_pedido</code> relaciona cada pedido con sus productos; y <code>pagos</code> guarda el pago correspondiente.</p>
+  <div class="relationship-grid">
+    <article><b>Cliente → pedidos</b><p>Un cliente puede hacer varios pedidos.</p></article>
+    <article><b>Pedido → productos</b><p>Un pedido puede incluir varios productos.</p></article>
+    <article><b>Pedido → pago</b><p>Cada pedido tiene un pago asociado.</p></article>
+  </div>
+</section>
+
+<section id="implementacion" class="dark">
+  <div class="title"><i>03</i><h2>Creación y carga</h2></div>
+  <div class="stats">
+    <b>7<small>tablas</small></b><b>40<small>clientes</small></b><b>30<small>productos</small></b><b>80<small>pedidos</small></b><b>483<small>registros</small></b>
+  </div>
+
+  <div class="evidence">
+    <article>
+      <h3>1. Creación de la base</h3>
+      <pre><code>CREATE DATABASE crepes_waffles_u4
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_0900_ai_ci;
+
+USE crepes_waffles_u4;</code></pre>
+      <p>Se creó una base independiente y se dejó activa para ejecutar el resto del trabajo.</p>
+      <img src="assets/u4-creacion-bd.jpg" alt="Código de creación de la base">
+    </article>
+
+    <article>
+      <h3>2. Creación de tablas</h3>
+      <pre><code>CREATE TABLE pedidos (
+  id_pedido INT PRIMARY KEY,
+  fecha DATE NOT NULL,
+  canal ENUM('Restaurante','Domicilio','Para llevar') NOT NULL,
+  estado ENUM('Pendiente','Completado','Cancelado') NOT NULL,
+  id_cliente INT NOT NULL,
+  id_sucursal INT NOT NULL,
+  FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente),
+  FOREIGN KEY (id_sucursal) REFERENCES sucursales(id_sucursal)
+);</code></pre>
+      <p>Las claves primarias identifican cada fila y las foráneas mantienen conectadas las tablas.</p>
+      <img src="assets/u4-creacion-tablas.jpg" alt="Creación de las siete tablas">
+    </article>
+
+    <article>
+      <h3>3. Datos principales</h3>
+      <pre><code>INSERT INTO productos
+(id_producto,id_categoria,nombre,precio_actual)
+VALUES
+(1,1,'Crepe de pollo y champiñones',32900),
+(2,1,'Crepe de carne al curry',34900);</code></pre>
+      <p>Primero se cargaron categorías, productos, clientes y sucursales porque los pedidos dependen de estos datos.</p>
+      <img src="assets/u4-insercion-datos.jpg" alt="Inserción de datos principales">
+    </article>
+
+    <article>
+      <h3>4. Transacciones</h3>
+      <pre><code>INSERT INTO pedidos
+(id_pedido,fecha,canal,estado,id_cliente,id_sucursal)
+VALUES
+(1,'2026-01-04','Restaurante','Completado',8,6);</code></pre>
+      <p>Después se cargaron 80 pedidos, 241 detalles y 80 pagos, sin duplicados ni advertencias.</p>
+      <img src="assets/u4-transacciones.jpg" alt="Inserción de pedidos detalles y pagos">
+    </article>
+  </div>
+</section>
+
+<section id="normalizacion" class="cream">
+  <div class="title"><i>04</i><h2>Tercera forma normal</h2></div>
+  <div class="normal-grid">
+    <article><i>1FN</i><h3>Un dato por celda</h3><p>Cada campo guarda un solo valor y cada fila tiene un identificador.</p></article>
+    <article><i>2FN</i><h3>Datos en su lugar</h3><p>Cada dato depende de la clave principal de su propia tabla.</p></article>
+    <article><i>3FN</i><h3>Sin repeticiones innecesarias</h3><p>Los datos del cliente, producto o sucursal no se repiten en cada venta.</p></article>
+  </div>
+  <p>Por ejemplo, el pedido solo guarda el código del cliente. El nombre, correo y ciudad permanecen en <code>clientes</code>. Así, un cambio se hace una sola vez.</p>
+</section>
+
+<section id="integridad">
+  <div class="title"><i>05</i><h2>Control de integridad</h2></div>
+  <pre><code>SELECT COUNT(*) AS detalles_sin_relacion
+FROM detalle_pedido d
+LEFT JOIN pedidos p ON d.id_pedido = p.id_pedido
+LEFT JOIN productos pr ON d.id_producto = pr.id_producto
+WHERE p.id_pedido IS NULL OR pr.id_producto IS NULL;</code></pre>
+  <img class="large screenshot" src="assets/u4-integridad.jpg" alt="Controles de integridad de la base">
+  <p>El control no encontró detalles sueltos y tampoco encontró diferencias entre el valor calculado de los pedidos y el valor pagado. Esto indica que las relaciones y los totales quedaron consistentes.</p>
+</section>
+
+<section id="resultados" class="cream">
+  <div class="title"><i>06</i><h2>Consultas y resultados</h2></div>
+  <h3>Consulta completa</h3>
+  <pre><code>SELECT p.id_pedido, p.fecha, p.canal, s.nombre AS sucursal,
+       c.nombre AS cliente, pr.nombre AS producto,
+       d.cantidad, d.precio_unitario, d.subtotal
+FROM pedidos p
+JOIN clientes c ON p.id_cliente = c.id_cliente
+JOIN sucursales s ON p.id_sucursal = s.id_sucursal
+JOIN detalle_pedido d ON p.id_pedido = d.id_pedido
+JOIN productos pr ON d.id_producto = pr.id_producto;</code></pre>
+  <img class="wide screenshot" src="assets/u4-operaciones.jpg" alt="Resultado de la consulta completa de operaciones">
+  <p>Esta consulta reúne la información que estaba separada en cinco tablas. Así se puede leer cada venta completa sin duplicar datos dentro de la base.</p>
+
+  <div class="result-grid">
+    <article>
+      <h3>Ventas por canal</h3>
+      <img src="assets/u4-ventas-canal.jpg" alt="Ventas por canal">
+      <p>Domicilio fue el canal con más ventas: $5.634.700. Además, concentró 243 unidades, bastante más que los otros canales.</p>
+    </article>
+    <article>
+      <h3>Productos más vendidos</h3>
+      <img src="assets/u4-productos-vendidos.jpg" alt="Productos más vendidos">
+      <p>La torta de chocolate y la limonada natural lideraron con 25 unidades cada una. La torta generó más ingresos por su mayor precio.</p>
+    </article>
+    <article>
+      <h3>Ventas por categoría</h3>
+      <img src="assets/u4-ventas-categoria.jpg" alt="Ventas por categoría">
+      <p>Los crepes salados generaron el mayor ingreso: $2.392.800. Las bebidas vendieron más unidades, pero dejaron menos ingresos por su menor precio.</p>
+    </article>
+    <article>
+      <h3>Clientes con mayores compras</h3>
+      <img src="assets/u4-clientes-compras.jpg" alt="Clientes con mayores compras">
+      <p>Joaquín Silva registró el mayor valor de compra, con $433.500 en dos pedidos.</p>
+    </article>
+    <article>
+      <h3>Ventas por sucursal</h3>
+      <img src="assets/u4-ventas-sucursal.jpg" alt="Ventas por sucursal">
+      <p>Buenavista lideró con $2.922.400. Parque 93 presentó el menor valor, con $899.100.</p>
+    </article>
+    <article>
+      <h3>Medios de pago</h3>
+      <img src="assets/u4-medios-pago.jpg" alt="Ventas por medio de pago">
+      <p>Cada medio se utilizó 20 veces. La tarjeta movió el mayor valor, aunque la diferencia entre medios fue pequeña.</p>
+    </article>
+  </div>
+
+  <h3>Comportamiento mensual</h3>
+  <img class="wide screenshot" src="assets/u4-ventas-mes.jpg" alt="Ventas mensuales">
+  <p>Se registraron 10 pedidos cada mes. Mayo fue el mes con mayores ventas, con $1.552.700, mientras marzo tuvo el menor resultado, con $1.293.300.</p>
+
+  <details>
+    <summary>Ver código de las consultas en MySQL Workbench</summary>
+    <img class="wide screenshot" src="assets/u4-consultas-codigo.jpg" alt="Código de las consultas analíticas">
+  </details>
+</section>
+
+<section id="conclusiones">
+  <div class="title"><i>07</i><h2>Conclusiones</h2></div>
+  <ol>
+    <li>La base quedó organizada en siete tablas y conserva correctamente sus relaciones.</li>
+    <li>Los controles muestran que los datos están completos y que los pagos coinciden con las ventas.</li>
+    <li>Las consultas permiten comparar canales, productos, categorías, clientes, sucursales y meses.</li>
+    <li>El domicilio fue el canal con mayor movimiento y los crepes salados fueron la categoría con mayor ingreso.</li>
+    <li>El modelo puede crecer con nuevos pedidos sin cambiar su estructura principal.</li>
+  </ol>
+  <h3>Referencias</h3>
+  <p>Crepes &amp; Waffles. (s. f.). <i>Historia</i>. <a href="https://www.crepesywaffles.com/historia">https://www.crepesywaffles.com/historia</a></p>
+  <p>Oracle. (s. f.). <i>MySQL Reference Manual: FOREIGN KEY Constraints</i>. <a href="https://dev.mysql.com/doc/refman/8.4/en/create-table-foreign-keys.html">https://dev.mysql.com/doc/refman/8.4/en/create-table-foreign-keys.html</a></p>
+  <p>Oracle. (s. f.). <i>MySQL Workbench Manual: EER Diagram</i>. <a href="https://dev.mysql.com/doc/workbench/en/wb-relationship-tools.html">https://dev.mysql.com/doc/workbench/en/wb-relationship-tools.html</a></p>
+</section>
+</main>
+<footer>Robinson Carrascal Ballesteros · Universidad Católica de Colombia</footer>
+</body>
+</html>
